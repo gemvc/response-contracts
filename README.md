@@ -31,3 +31,7 @@ composer test      # PHPUnit
 ## License
 
 MIT
+
+## Structured value codecs (development)
+
+`CodecInterface` is an additive, transport-independent contract for reversible structured serialization. Implementations live in their respective format packages and must preserve the interoperable value model, reject duplicate members and malformed inputs, and enforce byte/depth limits. Existing HTTP response interfaces are unchanged. Output-only response formats do not automatically qualify as bidirectional codecs. This contract is not yet a published release.
